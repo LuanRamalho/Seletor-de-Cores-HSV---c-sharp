@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Seletor de Cores HSV", "Seletor de Cores HSV.csproj", "{976449D8-E6E8-AF8C-8A4A-068B3B8CCE90}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{976449D8-E6E8-AF8C-8A4A-068B3B8CCE90}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{976449D8-E6E8-AF8C-8A4A-068B3B8CCE90}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{976449D8-E6E8-AF8C-8A4A-068B3B8CCE90}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{976449D8-E6E8-AF8C-8A4A-068B3B8CCE90}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C3EF853B-31CB-46BC-8542-558713AC43DF}
+	EndGlobalSection
+EndGlobal

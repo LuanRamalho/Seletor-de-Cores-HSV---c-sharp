@@ -1,0 +1,14 @@
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Seletor de Cores HSV\bin\Debug\net10.0-windows\Seletor de Cores HSV.exe
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Seletor de Cores HSV\bin\Debug\net10.0-windows\Seletor de Cores HSV.deps.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Seletor de Cores HSV\bin\Debug\net10.0-windows\Seletor de Cores HSV.runtimeconfig.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Seletor de Cores HSV\bin\Debug\net10.0-windows\Seletor de Cores HSV.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Seletor de Cores HSV\bin\Debug\net10.0-windows\Seletor de Cores HSV.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Seletor de Cores HSV\obj\Debug\net10.0-windows\Seletor de Cores HSV.GeneratedMSBuildEditorConfig.editorconfig
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Seletor de Cores HSV\obj\Debug\net10.0-windows\Seletor de Cores HSV.AssemblyInfoInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Seletor de Cores HSV\obj\Debug\net10.0-windows\Seletor de Cores HSV.AssemblyInfo.cs
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Seletor de Cores HSV\obj\Debug\net10.0-windows\Seletor de Cores HSV.csproj.CoreCompileInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Seletor de Cores HSV\obj\Debug\net10.0-windows\Seletor de Cores HSV.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Seletor de Cores HSV\obj\Debug\net10.0-windows\refint\Seletor de Cores HSV.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Seletor de Cores HSV\obj\Debug\net10.0-windows\Seletor de Cores HSV.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Seletor de Cores HSV\obj\Debug\net10.0-windows\Seletor de Cores HSV.genruntimeconfig.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Seletor de Cores HSV\obj\Debug\net10.0-windows\ref\Seletor de Cores HSV.dll
